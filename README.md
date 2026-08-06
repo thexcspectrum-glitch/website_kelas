@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Kelas X MIPA 3</title>
+  <title>Kelas XI MIPA 3</title>
   <link rel="stylesheet" href="color.css">
 </head>
 <body>
@@ -28,9 +28,9 @@
     <section id="jadwal">
       <h2>📅 Jadwal Pelajaran</h2>
       <ul>
-        <li>Senin: SKI, Sejarah, Bahasa Inggris, Bahasa Arab, Informatika</li>
-        <li>Selasa: Ekonomi, Bahasa Jawa, Sosiologi, Geografi, Tajwidul</li>
-        <li>Rabu: BK, Qur’an Hadis, Matematika, Bahasa Arab, Bahasa Indonesia, PPKn</li>
+        <li>Senin: Sejarah, Matwa, Bahasa Inggris, Bjawa, PKWU, TQ</li>
+        <li>Selasa: PKN, PJOK, SNB, Akidah Akhlak, Biologi</li>
+        <li>Rabu: Fisika, Qur’an Hadis, Matematika, Bahasa Arab, Bahasa Indonesia, PPKn</li>
         <li>Kamis: Akidah Akhlak, PJOK, SNB, Kimia, PKWU</li>
         <li>Jumat: Fisika, Bahasa Indonesia, Biologi, Fiqih</li>
       </ul>
