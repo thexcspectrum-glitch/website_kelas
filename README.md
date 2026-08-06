@@ -8,7 +8,7 @@
 </head>
 <body>
   <header>
-    <h1>KELAS X MIPA 3</h1>
+    <h1>KELAS XI MIPA 3</h1>
     <p>MAN 2 BLITAR - Angkatan 2025</p>
   </header>
 
@@ -30,9 +30,9 @@
       <ul>
         <li>Senin: Sejarah, Matwa, Bahasa Inggris, Bjawa, PKWU, TQ</li>
         <li>Selasa: PKN, PJOK, SNB, Akidah Akhlak, Biologi</li>
-        <li>Rabu: Fisika, Qur’an Hadis, Matematika, Bahasa Arab, Bahasa Indonesia, PPKn</li>
-        <li>Kamis: Akidah Akhlak, PJOK, SNB, Kimia, PKWU</li>
-        <li>Jumat: Fisika, Bahasa Indonesia, Biologi, Fiqih</li>
+        <li>Rabu: Fisika, Matlan, Kimia, Bahasa Indonesia, Biologi</li>
+        <li>Kamis: Fisika, Al Quran Hadist, Kimia, Matwa, SKI</li>
+        <li>Jumat: Matlan, Bahasa Arab, Bahasa Indonesia, Bahasa Inggris, Fiqih</li>
       </ul>
     </section>
 
@@ -52,7 +52,7 @@
       <tr><td>2</td><td>Ariyana Kurnia Putri</td><td>SNB</td></tr>
       <tr><td>3</td><td>Atina Nur Aini</td><td>EKONOMI</td></tr>
       <tr><td>4</td><td>Azimamushoffa</td><td>BK</td></tr>
-      <tr><td>5</td><td>Azriel Khalaf Faith</td><td>B. Indonesia</td></tr>
+      <tr><td>5</td><td>Azriel Khalaf Faith</td><td>BAHASA INDONESIA</td></tr>
       <tr><td>6</td><td>Dinda Nofia Ningrum</td><td>FISIKA</td></tr>
       <tr><td>7</td><td>Emisya Adila Leila Putri</td><td>PKN</td></tr>
       <tr><td>8</td><td>Keyla Dwi Kusumawati</td><td>KIMIA</td></tr>
@@ -64,13 +64,13 @@
       <tr><td>14</td><td>Luna Andini Alfaira</td><td>SKI</td></tr>
       <tr><td>15</td><td>Muhammad Dimas Aditya</td><td>EKONOMI</td></tr>
       <tr><td>16</td><td>Muhammad Hadid Alhabsy</td><td>GEOGRAFI</td></tr>
-      <tr><td>17</td><td>Nita Ainur Rohmah</td><td>MTK</td></tr>
-      <tr><td>18</td><td>Refina Citra Nirmala</td><td>B. Inggris</td></tr>
+      <tr><td>17</td><td>Nita Ainur Rohmah</td><td>MATWA</td></tr>
+      <tr><td>18</td><td>Refina Citra Nirmala</td><td>BAHASA INGGRIS</td></tr>
       <tr><td>19</td><td>Rizka Novalya</td><td>FIQIH</td></tr>
       <tr><td>20</td><td>Sofia Ramadhani</td><td>PKWU</td></tr>
-      <tr><td>21</td><td>Wildania Salsabila</td><td>Akidah Akhlaq</td></tr>
+      <tr><td>21</td><td>Wildania Salsabila</td><td>AKIDAH AKHLAQ</td></tr>
       <tr><td>22</td><td>Zahra Putri Avrilia</td><td>SOSIOLOGI</td></tr>
-      <tr><td>23</td><td>Zessy Syafina Nuril Maulida</td><td>TQ Usmani</td></tr>
+      <tr><td>23</td><td>Zessy Syafina Nuril Maulida</td><td>TQ BAHASA JAWAB</td></tr>
         </tbody>
       </table>
     </section>
@@ -79,11 +79,11 @@
     <section id="piket">
       <h2>🧹 Jadwal Piket</h2>
       <ul>
-        <li>Senin: Azima, Atina, Damar, Cinta, Fatimah, Keyla, Sofia</li>
-        <li>Selasa: Azhar, Nisa, Fidelia, Dinda, Leni, Rahma, Tya</li>
-        <li>Rabu: Azriel, Aura, Imelda, Nita, Luna, Refina, Wildania</li>
-        <li>Kamis: Dimas, Ariyana, Misya, Kamila, Ni’Matul, Zahra</li>
-        <li>Jumat: Bagus, Hadid, Faridhatul, Novita, Rizka, Zessy</li>
+        <li>Senin: Nana, Nita, Novita, Dinda, Aura, Zahra, Ara</li>
+        <li>Selasa: Fifi, Bagus, Tya, Refina, Hadid, Luna, Zessy</li>
+        <li>Rabu: Nisa, Damar, Rahma, Kamila, Azima, Wildania, Keyla</li>
+        <li>Kamis: Leni, Dimas, Imelda, Cinta, Emisya, Rizka</li>
+        <li>Jumat: Nikmatul, Azhar, Zalfa, Atina, Ariyana, Shofi</li>
       </ul>
     </section>
 
@@ -92,16 +92,15 @@
       <h2>📢 Pengumuman</h2>
       <p>Kas setiap hari Rabu <strong>5 RIBU RUPIAH</strong>.</p>
       <p>Study Club setiap hari Selasa <strong>DILARANG BOLOS</strong>.</p>
-      <p>Pramuka setiap hari Kamis <strong>DILARANG BOLOS</strong>.</p>
       <p>Pengembangan Diri setiap hari Jumat <strong>DILARANG BOLOS</strong>.</p>
     </section>
 
     <!-- Ketua -->
     <section id="ketua">
       <h2>👤 Ketua Kelas</h2>
-      <p>Nama: Leni Yunita Asri Asfiya'</p>
-      <p>Email: leniiasfiya@gmail.com</p>
-      <p>Instagram: @lenii_fiyaa</p>
+      <p>Nama: Damar Jagad Pramudya</p>
+      <p>Email: .</p>
+      <p>Instagram: @dmrprmudyaa</p>
     </section>
 
     <!-- Anggota -->
@@ -135,25 +134,32 @@
         <li>26. Rahmadani Amalia Wijayanti — <a href="https://www.instagram.com/luvwraw" target="_blank">@luvwraw</a></li>
         <li>27. Refina Citra Nirmala</li>
         <li>28. Rizka Novalya — <a href="https://www.instagram.com/_eeee.rrrrr" target="_blank">@_eeee.rrrrr</a></li>
-        <li>29. Sofia Ramadhani</li>
+        <li>29. Sofia Ramadhani — <a href="https://www.instagram.com/shofeiraa" target="_blank">@shofeiraa</a></li>
         <li>30. Tya Felisha — <a href="https://www.instagram.com/feldzfs" target="_blank">@feldzfs</a></li>
         <li>31. Wildania Salsabila — <a href="https://www.instagram.com/sixteenfebru" target="_blank">@sixteenfebru</a></li>
         <li>32. Zahra Putri Avrilia — <a href="https://www.instagram.com/zahrayyy_1212" target="_blank">@zahrayyy_1212</a></li>
-        <li>33. Zessy Syafina Nuril Maulida — <a href="https://www.instagram.com/zsysyfnaa_" target="_blank">@zsysyfnaa_</a></li>
+        <li>33. Zessy Syafina Nuril Maulida — <a href="https://www.instagram.com/zsysyfnaa_" target="_blank">@zsysyfnaa_</a>
+        <li>34. Naurah Zalfa Wahyudi — <a href="https://www.instagram.com/nrhzlfaww" target="_blank">@nrhzlfaww</a>
+        </li>
     </section>
 
     <!-- Struktur -->
     <section id="struktur">
       <h2>🏫 Struktur Organisasi Kelas</h2>
       <ul>
-        <li>Ketua Kelas: Leni</li>
-        <li>Wakil Ketua: Tya</li>
-        <li>Sekretaris: Damar</li>
-        <li>Sekretaris: Cinta</li>
-        <li>Bendahara: Rahma</li>
-        <li>Bendahara: Azhar</li>
-        <li>Perwakilan Kelas: Ni'matul</li>
-        <li>Perwakilan Kelas: Bagus</li>
+        <li>Ketua Kelas: Damar</li>
+        <li>Wakil Ketua: Dinda</li>
+        <li>Sekretaris: Wildania</li>
+        <li>Sekretaris: Dimas</li>
+        <li>Bendahara: Novita</li>
+        <li>Bendahara: Nana</li>
+        <li>Perwakilan Kelas: Fifi</li>
+        <li>Perwakilan Kelas: Kamila</li>
+        <li>Perwakilan Kelas: Azima</li>
+        <li>PDD: Nita</li>
+        <li>PDD: Zalfa</li>
+        <li>PDD: Zahra</li>
+        <li>PDD: Ara</li>
       </ul>
     </section>
 
@@ -161,12 +167,11 @@
     <section id="walikelas">
       <h2>📞 Kontak Wali Kelas</h2>
       <p>Ibu Melisa Nadhifatul Annisa</p>
-      <p>Instagram: <a href="https://www.instagram.com/melisaann_" target="_blank">@melisaann_</a></p>
     </section>
   </main>
 
   <footer>
-    <p>&copy; 2026 Kelas X MIPA 3 - MAN 2 Blitar</p>
+    <p>&copy; 2026 Kelas XI MIPA 3 - MAN 2 Blitar</p>
   </footer>
 </body>
 </html>
@@ -174,7 +179,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Kelas X MIPA 3</title>
+  <title>Kelas XI MIPA 3</title>
   <link rel="stylesheet" href="color.css">
 </head>
 
